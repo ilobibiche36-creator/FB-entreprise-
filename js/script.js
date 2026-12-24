@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Remplacement centralisé des coordonnées et informations de l'entreprise.
   document.querySelectorAll("[data-contact]").forEach(el => {
     const key = el.dataset.contact;
-    const value = cfg.contact?.[key] || "À définir";
+    const value = cfg.contact?.[key] || "243851515982";
     el.textContent = value;
   });
   document.querySelectorAll("[data-company]").forEach(el => {
@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   const waLink = document.querySelector("[data-whatsapp-link]");
   const wa = (cfg.contact?.whatsapp || "").replace(/\D/g, "");
-  if (waLink && wa && cfg.contact.whatsapp !== "À définir") {
+  if (waLink && wa && cfg.contact.whatsapp !== "243851515982") {
     waLink.href = `https://wa.me/${wa}`; waLink.target = "_blank"; waLink.rel = "noopener noreferrer"; waLink.hidden = false;
   }
 
