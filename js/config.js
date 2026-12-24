@@ -14,8 +14,8 @@ window.FB_CONFIG = {
     { id: "assistance", title: "Assistance informatique", short: "Une aide pour comprendre et résoudre vos difficultés informatiques.", price: "Prix à définir", image: "images/assistance.svg", description: "Accompagnement pour diagnostiquer les difficultés informatiques et vous orienter vers une solution adaptée." }
   ],
   contact: {
-    phone: "À définir",
-    whatsapp: "À définir", // Format international, chiffres uniquement, ex. 243XXXXXXXXX
+    phone:+243851515982
+    whatsapp:851515982
     email: "À définir",
     address: "À définir",
     facebook: "À définir",
